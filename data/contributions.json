@@ -1,22 +1,22 @@
 {
   "username": "NINJA-1029",
-  "generated_at": "2026-11-10T06:09:57Z",
+  "generated_at": "2026-11-11T04:56:02Z",
   "range": {
     "start": "2025-11-09",
+    "end": "2026-11-11"
+  },
+  "total_contributions": 625,
+  "active_days": 145,
+  "avg_per_active_day": 4.3,
+  "current_streak": {
+    "length": 96,
+    "start": "2026-08-07",
     "end": "2026-11-10"
   },
-  "total_contributions": 629,
-  "active_days": 144,
-  "avg_per_active_day": 4.4,
-  "current_streak": {
-    "length": 95,
-    "start": "2026-08-07",
-    "end": "2026-11-09"
-  },
   "longest_streak": {
-    "length": 95,
+    "length": 96,
     "start": "2026-08-07",
-    "end": "2026-11-09"
+    "end": "2026-11-10"
   },
   "best_day": {
     "date": "2026-09-05",
@@ -69,11 +69,11 @@
     },
     {
       "month": "2026-10",
-      "total": 42
+      "total": 37
     },
     {
       "month": "2026-11",
-      "total": 30
+      "total": 31
     }
   ],
   "days": [
@@ -1439,7 +1439,7 @@
     },
     {
       "date": "2026-10-15",
-      "count": 8
+      "count": 4
     },
     {
       "date": "2026-10-16",
@@ -1463,7 +1463,7 @@
     },
     {
       "date": "2026-10-21",
-      "count": 2
+      "count": 1
     },
     {
       "date": "2026-10-22",
@@ -1543,6 +1543,10 @@
     },
     {
       "date": "2026-11-10",
+      "count": 1
+    },
+    {
+      "date": "2026-11-11",
       "count": 0
     }
   ]
